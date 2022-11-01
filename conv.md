@@ -1,3 +1,5 @@
+https://github.com/dlsyscourse/public_notebooks/blob/main/convolution_implementation.ipynb
+
 ## Multi-channel convolution
 
 https://youtu.be/-5RPPjn0hPg?t=1107
