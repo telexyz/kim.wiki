@@ -11,7 +11,9 @@
 
 - - -
 
-[Need to clear](https://forum.dlsyscourse.org/t/calling-detach-to-reduce-tensor-count-causes-hw1-test-compute-gradient-fail/2469)
+## Cần làm rõ
+
+https://forum.dlsyscourse.org/t/calling-detach-to-reduce-tensor-count-causes-hw1-test-compute-gradient-fail/2469
 
 Calling detach() in backward will fail test gradient_of_gradient. I don't think it's important, since we never do gradient_of_gradient in optimization.
 
@@ -19,3 +21,5 @@ Calling detach() in backward will fail test gradient_of_gradient. I don't think 
 
 Don't know why tensor count of the test case is exactly 1132?
 <img width="816" alt="Screen Shot 2022-10-31 at 22 24 37" src="https://user-images.githubusercontent.com/8133/199241733-4299ed4a-d62b-4599-8ddc-d8f1017fcede.png">
+
+<img width="789" alt="Screen Shot 2022-11-02 at 04 54 14" src="https://user-images.githubusercontent.com/8133/199349378-f7d6d50d-b46b-4d77-aacf-e3fc6bf57c42.png">
